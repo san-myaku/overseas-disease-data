@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T11:06:57+09:00",
-  "last_success_at": "2026-11-29T11:06:57+09:00",
-  "run_status": "ok",
+  "generated_at": "2026-11-30T11:45:19+09:00",
+  "last_success_at": "2026-11-30T11:45:19+09:00",
+  "run_status": "degraded",
   "health": {
-    "overall": "OK",
-    "message": "全情報源 正常"
+    "overall": "WARN",
+    "message": "一部の情報源に注意が必要です"
   },
   "validation": {
     "maff_hpai": {
@@ -19,18 +19,18 @@
       "name": "WOAH WAHIS",
       "status": "ok",
       "url": "https://wahis.woah.org/",
-      "attempted_at": "2026-11-29T11:06:57+09:00",
-      "fetched_at": "2026-11-29T11:06:57+09:00",
-      "record_count": 186,
-      "detail": "直近窓 186報告 / 収集OK",
+      "attempted_at": "2026-11-30T11:45:19+09:00",
+      "fetched_at": "2026-11-30T11:45:19+09:00",
+      "record_count": 185,
+      "detail": "直近窓 185報告 / 収集OK",
       "error": false
     },
     "aphis": {
       "name": "USDA APHIS",
       "status": "ok",
       "url": "https://www.aphis.usda.gov/",
-      "attempted_at": "2026-11-29T11:06:57+09:00",
-      "fetched_at": "2026-11-29T11:06:25+09:00",
+      "attempted_at": "2026-11-30T11:45:19+09:00",
+      "fetched_at": "2026-11-30T11:44:28+09:00",
       "record_count": 16,
       "detail": "自動取得 当日更新（aphis_export.csv）",
       "error": false
@@ -39,8 +39,8 @@
       "name": "Brazil MAPA",
       "status": "ok",
       "url": "https://mapa-indicadores.agricultura.gov.br/",
-      "attempted_at": "2026-11-29T11:06:57+09:00",
-      "fetched_at": "2026-11-29T11:06:42+09:00",
+      "attempted_at": "2026-11-30T11:45:19+09:00",
+      "fetched_at": "2026-11-30T11:44:45+09:00",
       "record_count": 7,
       "detail": "自動取得 当日更新（mapa_export.xlsx）",
       "error": false
@@ -49,8 +49,8 @@
       "name": "カナダ CFIA",
       "status": "ok",
       "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders",
-      "attempted_at": "2026-11-29T11:06:57+09:00",
-      "fetched_at": "2026-11-29T11:06:57+09:00",
+      "attempted_at": "2026-11-30T11:45:19+09:00",
+      "fetched_at": "2026-11-30T11:45:19+09:00",
       "record_count": 708,
       "detail": "カナダの発生情報を確認（新規0件）",
       "error": false
@@ -59,8 +59,8 @@
       "name": "MAFF HPAI輸入停止",
       "status": "ok",
       "url": "https://www.maff.go.jp/aqs/topix/im/hpai.html",
-      "attempted_at": "2026-11-29T11:06:57+09:00",
-      "fetched_at": "2026-11-29T11:06:57+09:00",
+      "attempted_at": "2026-11-30T11:45:19+09:00",
+      "fetched_at": "2026-11-30T11:45:19+09:00",
       "record_count": 38,
       "detail": "27国 読込",
       "error": false
@@ -69,31 +69,31 @@
       "name": "MAFF 偶蹄類輸入停止",
       "status": "ok",
       "url": "https://www.maff.go.jp/aqs/hou/require/sub2.html",
-      "attempted_at": "2026-11-29T11:06:57+09:00",
-      "fetched_at": "2026-11-29T11:06:57+09:00",
+      "attempted_at": "2026-11-30T11:45:19+09:00",
+      "fetched_at": "2026-11-30T11:45:19+09:00",
       "record_count": 22,
       "detail": "33国 読込",
       "error": false
     },
     "condition_audit": {
       "name": "家畜衛生条件監査",
-      "status": "ok",
+      "status": "warn",
       "url": "https://www.maff.go.jp/aqs/hou/require/",
-      "attempted_at": "2026-11-29T11:06:57+09:00",
-      "fetched_at": "2026-11-29T11:06:57+09:00",
+      "attempted_at": "2026-11-30T11:45:19+09:00",
+      "fetched_at": "2026-11-30T11:45:19+09:00",
       "record_count": null,
-      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 233件を更新監視",
-      "error": false
+      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 233件を更新監視 / 公式PDF更新 71件。公式PDF: LSOfficialListingOvineEVProgram.pdf；公式PDF: OfficialListingofEligibleSuppliersforJapan.pdf；公式PDF: chicken-meet-29.pdf",
+      "error": true
     },
     "uk": {
       "name": "英国公式ページ更新監視",
-      "status": "ok",
+      "status": "warn",
       "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
-      "attempted_at": "2026-11-29T11:06:57+09:00",
-      "fetched_at": "2026-11-29T11:06:57+09:00",
+      "attempted_at": "2026-11-30T11:45:19+09:00",
+      "fetched_at": "2026-11-30T11:45:19+09:00",
       "record_count": null,
-      "detail": "最終更新: 2026-11-26T18:03:26+00:00 / 最新更新: HPAI H5N1 was confirmed in commercial poultry near Wesham, Fylde, Lancashire (AIV2026/37). A 3km protection zone and a 10km surveillance zone have been declared around the premises.",
-      "error": false
+      "detail": "英国公式ページ更新あり。発生・リスク評価等を確認してください。最終更新: 2026-11-29T17:38:42+00:00 / 最新更新: HPAI H5N1 was confirmed in commercial poultry at: - a second premises near Driffield, East Riding of Yorkshire, East Riding of Yorkshire (AIV2026/39). - a third premises near Driffield, East Riding of Yorkshire, East Riding of Yorkshire (AIV 2026/40) A 3km protection zone and a 10km surveillance zone have been declared around each of the premises. HPAI H5N1 was confirmed in commercial poultry at a second premises near Coningsby, East Lindsey, Lincolnshire (AIV 2026/38). A 3km protection zone and a 10km surveillance zone have been declared around the premises.",
+      "error": true
     }
   },
   "summary": {
@@ -252965,19 +252965,19 @@
   "monitoring": [
     {
       "name": "英国 (gov.uk)",
-      "status": "変更なし",
-      "changed": false,
+      "status": "更新あり",
+      "changed": true,
       "ok": true,
       "reliable": true,
       "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
-      "detail": "最終更新: 2026-11-26T18:03:26+00:00 / 最新更新: HPAI H5N1 was confirmed in commercial poultry near Wesham, Fylde, Lancashire (AIV2026/37). A 3km protection zone and a 10km surveillance zone have been declared around the premises.",
+      "detail": "最終更新: 2026-11-29T17:38:42+00:00 / 最新更新: HPAI H5N1 was confirmed in commercial poultry at: - a second premises near Driffield, East Riding of Yorkshire, East Riding of Yorkshire (AIV2026/39). - a third premises near Driffield, East Riding of Yorkshire, East Riding of Yorkshire (AIV 2026/40) A 3km protection zone and a 10km surveillance zone have been declared around each of the premises. HPAI H5N1 was confirmed in commercial poultry at a second premises near Coningsby, East Lindsey, Lincolnshire (AIV 2026/38). A 3km protection zone and a 10km surveillance zone have been declared around the premises.",
       "issues": [],
       "reviewed_count": null
     },
     {
       "name": "MAPA (ブラジル)",
-      "status": "更新あり",
-      "changed": true,
+      "status": "変更なし",
+      "changed": false,
       "ok": true,
       "reliable": false,
       "url": "https://mapa-indicadores.agricultura.gov.br/publico/extensions/SRN_v2_EN/SRN_v2_EN.html",
@@ -252998,21 +252998,27 @@
     },
     {
       "name": "家畜衛生条件PDF/判定CSV",
-      "status": "公式ページ監視",
-      "changed": false,
+      "status": "公式情報更新あり",
+      "changed": true,
       "ok": true,
       "reliable": true,
       "url": "https://www.maff.go.jp/aqs/hou/require/",
-      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 233件を更新監視",
-      "issues": [],
+      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 233件を更新監視 / 公式PDF更新 71件。公式PDF: LSOfficialListingOvineEVProgram.pdf；公式PDF: OfficialListingofEligibleSuppliersforJapan.pdf；公式PDF: chicken-meet-29.pdf",
+      "issues": [
+        "公式PDF: LSOfficialListingOvineEVProgram.pdf",
+        "公式PDF: OfficialListingofEligibleSuppliersforJapan.pdf",
+        "公式PDF: chicken-meet-29.pdf",
+        "公式PDF: chicken-meet-3.pdf",
+        "公式PDF: chicken-meet-61.pdf"
+      ],
       "reviewed_count": 0
     }
   ],
-  "report_date": "2026-11-28",
+  "report_date": "2026-11-29",
   "daily_report": {
-    "report_date": "2026-11-28",
-    "first_generated_at": "2026-11-29T11:06:57+09:00",
-    "updated_at": "2026-11-29T11:06:57+09:00",
+    "report_date": "2026-11-29",
+    "first_generated_at": "2026-11-30T11:45:19+09:00",
+    "updated_at": "2026-11-30T11:45:19+09:00",
     "run_count": 1,
     "summary": {
       "total_rows": 0,
