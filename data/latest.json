@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T11:21:58+09:00",
-  "last_success_at": "2026-12-06T11:21:58+09:00",
-  "run_status": "ok",
+  "generated_at": "2026-12-07T11:36:03+09:00",
+  "last_success_at": "2026-12-07T11:36:03+09:00",
+  "run_status": "degraded",
   "health": {
-    "overall": "OK",
-    "message": "全情報源 正常"
+    "overall": "WARN",
+    "message": "一部の情報源に注意が必要です"
   },
   "validation": {
     "maff_hpai": {
@@ -19,18 +19,18 @@
       "name": "WOAH WAHIS",
       "status": "ok",
       "url": "https://wahis.woah.org/",
-      "attempted_at": "2026-12-06T11:21:58+09:00",
-      "fetched_at": "2026-12-06T11:21:58+09:00",
-      "record_count": 200,
-      "detail": "直近窓 200報告 / 収集OK",
+      "attempted_at": "2026-12-07T11:36:03+09:00",
+      "fetched_at": "2026-12-07T11:36:03+09:00",
+      "record_count": 195,
+      "detail": "直近窓 195報告 / 収集OK",
       "error": false
     },
     "aphis": {
       "name": "USDA APHIS",
       "status": "ok",
       "url": "https://www.aphis.usda.gov/",
-      "attempted_at": "2026-12-06T11:21:58+09:00",
-      "fetched_at": "2026-12-06T11:21:24+09:00",
+      "attempted_at": "2026-12-07T11:36:03+09:00",
+      "fetched_at": "2026-12-07T11:35:01+09:00",
       "record_count": 12,
       "detail": "自動取得 当日更新（aphis_export.csv）",
       "error": false
@@ -39,8 +39,8 @@
       "name": "Brazil MAPA",
       "status": "ok",
       "url": "https://mapa-indicadores.agricultura.gov.br/",
-      "attempted_at": "2026-12-06T11:21:58+09:00",
-      "fetched_at": "2026-12-06T11:21:40+09:00",
+      "attempted_at": "2026-12-07T11:36:03+09:00",
+      "fetched_at": "2026-12-07T11:35:22+09:00",
       "record_count": 7,
       "detail": "自動取得 当日更新（mapa_export.xlsx）",
       "error": false
@@ -49,8 +49,8 @@
       "name": "カナダ CFIA",
       "status": "ok",
       "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders",
-      "attempted_at": "2026-12-06T11:21:58+09:00",
-      "fetched_at": "2026-12-06T11:21:58+09:00",
+      "attempted_at": "2026-12-07T11:36:03+09:00",
+      "fetched_at": "2026-12-07T11:36:03+09:00",
       "record_count": 712,
       "detail": "カナダの発生情報を確認（新規0件）",
       "error": false
@@ -59,8 +59,8 @@
       "name": "MAFF HPAI輸入停止",
       "status": "ok",
       "url": "https://www.maff.go.jp/aqs/topix/im/hpai.html",
-      "attempted_at": "2026-12-06T11:21:58+09:00",
-      "fetched_at": "2026-12-06T11:21:58+09:00",
+      "attempted_at": "2026-12-07T11:36:03+09:00",
+      "fetched_at": "2026-12-07T11:36:03+09:00",
       "record_count": 38,
       "detail": "27国 読込",
       "error": false
@@ -69,28 +69,28 @@
       "name": "MAFF 偶蹄類輸入停止",
       "status": "ok",
       "url": "https://www.maff.go.jp/aqs/hou/require/sub2.html",
-      "attempted_at": "2026-12-06T11:21:58+09:00",
-      "fetched_at": "2026-12-06T11:21:58+09:00",
+      "attempted_at": "2026-12-07T11:36:03+09:00",
+      "fetched_at": "2026-12-07T11:36:03+09:00",
       "record_count": 22,
       "detail": "33国 読込",
       "error": false
     },
     "condition_audit": {
       "name": "家畜衛生条件監査",
-      "status": "ok",
+      "status": "warn",
       "url": "https://www.maff.go.jp/aqs/hou/require/",
-      "attempted_at": "2026-12-06T11:21:58+09:00",
-      "fetched_at": "2026-12-06T11:21:58+09:00",
+      "attempted_at": "2026-12-07T11:36:03+09:00",
+      "fetched_at": "2026-12-07T11:36:03+09:00",
       "record_count": null,
-      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 234件を更新監視",
-      "error": false
+      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 234件を更新監視 / 公式PDF更新 98件。公式PDF: chicken-meet-24.pdf；公式PDF: chicken-meet-25.pdf；公式PDF: chicken-meet-29.pdf",
+      "error": true
     },
     "uk": {
       "name": "英国公式ページ更新監視",
       "status": "ok",
       "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
-      "attempted_at": "2026-12-06T11:21:58+09:00",
-      "fetched_at": "2026-12-06T11:21:58+09:00",
+      "attempted_at": "2026-12-07T11:36:03+09:00",
+      "fetched_at": "2026-12-07T11:36:03+09:00",
       "record_count": null,
       "detail": "最終更新: 2026-11-30T14:24:17+00:00 / 最新更新: Added The Avian Influenza and Influenza of Avian Origin in Mammals (Amendment) (England) Order 2026 under the 'Bird flu legislation' heading.",
       "error": false
@@ -100702,72 +100702,15 @@
           "key": "rio grande do sul",
           "name_en": "Rio Grande do Sul",
           "name_jp": "リオグランデ・ド・スル州（43）",
-          "status": "partial_state",
-          "active_regions_en": [
-            "Selbach"
-          ],
-          "active_regions_jp": [
-            "セウバック市"
-          ],
+          "status": "inactive",
+          "active_regions_en": [],
+          "active_regions_jp": [],
           "state_hold_date": "",
           "state_hold_date_iso": "",
           "state_hold_source_url": "",
           "state_hold_raw_text": "",
           "state_hold_events": [],
-          "active_entries": [
-            {
-              "country_en": "Brazil",
-              "commodity": "poultry_meat",
-              "state_key": "rio grande do sul",
-              "state_name_en": "Rio Grande do Sul",
-              "state_name_jp": "リオグランデ・ド・スル州（43）",
-              "state_status": "partial_state",
-              "region_en": "Selbach",
-              "region_jp": "セウバック市",
-              "scope": "partial_region",
-              "specified_date": "2026年9月3日",
-              "specified_date_iso": "2026-09-03",
-              "specified_date_source_url": "",
-              "hold_date": "",
-              "hold_date_iso": "",
-              "hold_source_url": "",
-              "suspension_date": "2026年10月7日",
-              "suspension_date_iso": "2026-10-07",
-              "suspension_source_url": "",
-              "cancellation_date": "",
-              "cancellation_date_iso": "",
-              "cancellation_source_url": "",
-              "suspension_decision_date": "",
-              "suspension_effective_date": "",
-              "date_source": {
-                "specified_date": "table",
-                "hold_date": "",
-                "suspension_date": "table",
-                "cancellation_date": ""
-              },
-              "events": [
-                {
-                  "type": "specified",
-                  "date": "2026年9月3日",
-                  "date_iso": "2026-09-03",
-                  "source_url": "",
-                  "date_source": "table"
-                },
-                {
-                  "type": "suspension",
-                  "date": "2026年10月7日",
-                  "date_iso": "2026-10-07",
-                  "source_url": "",
-                  "date_source": "table"
-                }
-              ],
-              "raw_text": "(1)家きん肉、臓器等及びこれらの加工品 Poultry meat, viscera and their products etc.(2)家きんの卵及びその加工品Eggs and their products.ただし、*別途定める日以前にと殺又は採卵された上記品目であり、輸出されるまでの間、防疫上安全かつ衛生的に保管又は輸送されたものであること（同日付までに加工、梱包まで終了していることが必要）をブラジル政府が証明しているものについては、輸入停止措置の対象外(*) However, poultry meat etc. will be exempted from suspension if they are accompanied with health certificates attesting that these products were produced (including packaging) on and before the specified dates and were stored and handled in a way to prevent exposure of pathogens of any animal infectious diseases prior to shipment. / リオグランデ・ド・スル州（43）Rio Grande do Sul / セウバック市（4320305）Selbach / 2026年09月03日 / 2026年10月07日",
-              "source_url": "",
-              "active": true,
-              "history": false,
-              "history_status": "active"
-            }
-          ],
+          "active_entries": [],
           "history_entries": [
             {
               "country_en": "Brazil",
@@ -100775,7 +100718,7 @@
               "state_key": "rio grande do sul",
               "state_name_en": "Rio Grande do Sul",
               "state_name_jp": "リオグランデ・ド・スル州（43）",
-              "state_status": "partial_state",
+              "state_status": "inactive",
               "region_en": "Coqueiros do sul",
               "region_jp": "コケイロス・ド・スル市",
               "scope": "partial_region",
@@ -100834,7 +100777,66 @@
               "state_key": "rio grande do sul",
               "state_name_en": "Rio Grande do Sul",
               "state_name_jp": "リオグランデ・ド・スル州（43）",
-              "state_status": "partial_state",
+              "state_status": "inactive",
+              "region_en": "Selbach",
+              "region_jp": "セウバック市",
+              "scope": "partial_region",
+              "specified_date": "2026年9月3日",
+              "specified_date_iso": "2026-09-03",
+              "specified_date_source_url": "",
+              "hold_date": "",
+              "hold_date_iso": "",
+              "hold_source_url": "",
+              "suspension_date": "2026年10月7日",
+              "suspension_date_iso": "2026-10-07",
+              "suspension_source_url": "",
+              "cancellation_date": "2026年12月7日",
+              "cancellation_date_iso": "2026-12-07",
+              "cancellation_source_url": "",
+              "suspension_decision_date": "",
+              "suspension_effective_date": "",
+              "date_source": {
+                "specified_date": "table",
+                "hold_date": "",
+                "suspension_date": "table",
+                "cancellation_date": "table"
+              },
+              "events": [
+                {
+                  "type": "specified",
+                  "date": "2026年9月3日",
+                  "date_iso": "2026-09-03",
+                  "source_url": "",
+                  "date_source": "table"
+                },
+                {
+                  "type": "suspension",
+                  "date": "2026年10月7日",
+                  "date_iso": "2026-10-07",
+                  "source_url": "",
+                  "date_source": "table"
+                },
+                {
+                  "type": "cancellation",
+                  "date": "2026年12月7日",
+                  "date_iso": "2026-12-07",
+                  "source_url": "",
+                  "date_source": "table"
+                }
+              ],
+              "raw_text": "(1)家きん肉、臓器等及びこれらの加工品 Poultry meat, viscera and their products etc.(2)家きんの卵及びその加工品Eggs and their products.ただし、*別途定める日以前にと殺又は採卵された上記品目であり、輸出されるまでの間、防疫上安全かつ衛生的に保管又は輸送されたものであること（同日付までに加工、梱包まで終了していることが必要）をブラジル政府が証明しているものについては、輸入停止措置の対象外(*) However, poultry meat etc. will be exempted from suspension if they are accompanied with health certificates attesting that these products were produced (including packaging) on and before the specified dates and were stored and handled in a way to prevent exposure of pathogens of any animal infectious diseases prior to shipment. / リオグランデ・ド・スル州（43）Rio Grande do Sul / セウバック市（4320305）Selbach / 2026年09月03日 / 2026年10月07日 / 2026年12月07日",
+              "source_url": "",
+              "active": false,
+              "history": true,
+              "history_status": "resolved"
+            },
+            {
+              "country_en": "Brazil",
+              "commodity": "poultry_meat",
+              "state_key": "rio grande do sul",
+              "state_name_en": "Rio Grande do Sul",
+              "state_name_jp": "リオグランデ・ド・スル州（43）",
+              "state_status": "inactive",
               "region_en": "Montenegro",
               "region_jp": "モンテネグロ市（4312401）",
               "scope": "partial_region",
@@ -101206,58 +101208,6 @@
             }
           ],
           "raw_text": "(1)家きん肉、臓器等及びこれらの加工品 Poultry meat, viscera and their products etc.(2)家きんの卵及びその加工品Eggs and their products.ただし、*別途定める日以前にと殺又は採卵された上記品目であり、輸出されるまでの間、防疫上安全かつ衛生的に保管又は輸送されたものであること（同日付までに加工、梱包まで終了していることが必要）をブラジル政府が証明しているものについては、輸入停止措置の対象外(*) However, poultry meat etc. will be exempted from suspension if they are accompanied with health certificates attesting that these products were produced (including packaging) on and before the specified dates and were stored and handled in a way to prevent exposure of pathogens of any animal infectious diseases prior to shipment. / エスピリト・サント州（32）Espirito Santo / サン・マテウス市（3204906） São Mateus / 2026年10月19日 / 2026年11月25日",
-          "source_url": "",
-          "active": true,
-          "history": false,
-          "history_status": "active"
-        },
-        {
-          "country_en": "Brazil",
-          "commodity": "poultry_meat",
-          "state_key": "rio grande do sul",
-          "state_name_en": "Rio Grande do Sul",
-          "state_name_jp": "リオグランデ・ド・スル州（43）",
-          "state_status": "partial_state",
-          "region_en": "Selbach",
-          "region_jp": "セウバック市",
-          "scope": "partial_region",
-          "specified_date": "2026年9月3日",
-          "specified_date_iso": "2026-09-03",
-          "specified_date_source_url": "",
-          "hold_date": "",
-          "hold_date_iso": "",
-          "hold_source_url": "",
-          "suspension_date": "2026年10月7日",
-          "suspension_date_iso": "2026-10-07",
-          "suspension_source_url": "",
-          "cancellation_date": "",
-          "cancellation_date_iso": "",
-          "cancellation_source_url": "",
-          "suspension_decision_date": "",
-          "suspension_effective_date": "",
-          "date_source": {
-            "specified_date": "table",
-            "hold_date": "",
-            "suspension_date": "table",
-            "cancellation_date": ""
-          },
-          "events": [
-            {
-              "type": "specified",
-              "date": "2026年9月3日",
-              "date_iso": "2026-09-03",
-              "source_url": "",
-              "date_source": "table"
-            },
-            {
-              "type": "suspension",
-              "date": "2026年10月7日",
-              "date_iso": "2026-10-07",
-              "source_url": "",
-              "date_source": "table"
-            }
-          ],
-          "raw_text": "(1)家きん肉、臓器等及びこれらの加工品 Poultry meat, viscera and their products etc.(2)家きんの卵及びその加工品Eggs and their products.ただし、*別途定める日以前にと殺又は採卵された上記品目であり、輸出されるまでの間、防疫上安全かつ衛生的に保管又は輸送されたものであること（同日付までに加工、梱包まで終了していることが必要）をブラジル政府が証明しているものについては、輸入停止措置の対象外(*) However, poultry meat etc. will be exempted from suspension if they are accompanied with health certificates attesting that these products were produced (including packaging) on and before the specified dates and were stored and handled in a way to prevent exposure of pathogens of any animal infectious diseases prior to shipment. / リオグランデ・ド・スル州（43）Rio Grande do Sul / セウバック市（4320305）Selbach / 2026年09月03日 / 2026年10月07日",
           "source_url": "",
           "active": true,
           "history": false,
@@ -101684,7 +101634,7 @@
           "state_key": "rio grande do sul",
           "state_name_en": "Rio Grande do Sul",
           "state_name_jp": "リオグランデ・ド・スル州（43）",
-          "state_status": "partial_state",
+          "state_status": "inactive",
           "region_en": "Coqueiros do sul",
           "region_jp": "コケイロス・ド・スル市",
           "scope": "partial_region",
@@ -101743,7 +101693,66 @@
           "state_key": "rio grande do sul",
           "state_name_en": "Rio Grande do Sul",
           "state_name_jp": "リオグランデ・ド・スル州（43）",
-          "state_status": "partial_state",
+          "state_status": "inactive",
+          "region_en": "Selbach",
+          "region_jp": "セウバック市",
+          "scope": "partial_region",
+          "specified_date": "2026年9月3日",
+          "specified_date_iso": "2026-09-03",
+          "specified_date_source_url": "",
+          "hold_date": "",
+          "hold_date_iso": "",
+          "hold_source_url": "",
+          "suspension_date": "2026年10月7日",
+          "suspension_date_iso": "2026-10-07",
+          "suspension_source_url": "",
+          "cancellation_date": "2026年12月7日",
+          "cancellation_date_iso": "2026-12-07",
+          "cancellation_source_url": "",
+          "suspension_decision_date": "",
+          "suspension_effective_date": "",
+          "date_source": {
+            "specified_date": "table",
+            "hold_date": "",
+            "suspension_date": "table",
+            "cancellation_date": "table"
+          },
+          "events": [
+            {
+              "type": "specified",
+              "date": "2026年9月3日",
+              "date_iso": "2026-09-03",
+              "source_url": "",
+              "date_source": "table"
+            },
+            {
+              "type": "suspension",
+              "date": "2026年10月7日",
+              "date_iso": "2026-10-07",
+              "source_url": "",
+              "date_source": "table"
+            },
+            {
+              "type": "cancellation",
+              "date": "2026年12月7日",
+              "date_iso": "2026-12-07",
+              "source_url": "",
+              "date_source": "table"
+            }
+          ],
+          "raw_text": "(1)家きん肉、臓器等及びこれらの加工品 Poultry meat, viscera and their products etc.(2)家きんの卵及びその加工品Eggs and their products.ただし、*別途定める日以前にと殺又は採卵された上記品目であり、輸出されるまでの間、防疫上安全かつ衛生的に保管又は輸送されたものであること（同日付までに加工、梱包まで終了していることが必要）をブラジル政府が証明しているものについては、輸入停止措置の対象外(*) However, poultry meat etc. will be exempted from suspension if they are accompanied with health certificates attesting that these products were produced (including packaging) on and before the specified dates and were stored and handled in a way to prevent exposure of pathogens of any animal infectious diseases prior to shipment. / リオグランデ・ド・スル州（43）Rio Grande do Sul / セウバック市（4320305）Selbach / 2026年09月03日 / 2026年10月07日 / 2026年12月07日",
+          "source_url": "",
+          "active": false,
+          "history": true,
+          "history_status": "resolved"
+        },
+        {
+          "country_en": "Brazil",
+          "commodity": "poultry_meat",
+          "state_key": "rio grande do sul",
+          "state_name_en": "Rio Grande do Sul",
+          "state_name_jp": "リオグランデ・ド・スル州（43）",
+          "state_status": "inactive",
           "region_en": "Montenegro",
           "region_jp": "モンテネグロ市（4312401）",
           "scope": "partial_region",
@@ -253190,21 +253199,27 @@
     },
     {
       "name": "家畜衛生条件PDF/判定CSV",
-      "status": "公式ページ監視",
-      "changed": false,
+      "status": "公式情報更新あり",
+      "changed": true,
       "ok": true,
       "reliable": true,
       "url": "https://www.maff.go.jp/aqs/hou/require/",
-      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 234件を更新監視",
-      "issues": [],
+      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 234件を更新監視 / 公式PDF更新 98件。公式PDF: chicken-meet-24.pdf；公式PDF: chicken-meet-25.pdf；公式PDF: chicken-meet-29.pdf",
+      "issues": [
+        "公式PDF: chicken-meet-24.pdf",
+        "公式PDF: chicken-meet-25.pdf",
+        "公式PDF: chicken-meet-29.pdf",
+        "公式PDF: chicken-meet-4.pdf",
+        "公式PDF: chicken-meet-40.pdf"
+      ],
       "reviewed_count": 0
     }
   ],
-  "report_date": "2026-12-05",
+  "report_date": "2026-12-06",
   "daily_report": {
-    "report_date": "2026-12-05",
-    "first_generated_at": "2026-12-06T11:21:58+09:00",
-    "updated_at": "2026-12-06T11:21:58+09:00",
+    "report_date": "2026-12-06",
+    "first_generated_at": "2026-12-07T11:36:03+09:00",
+    "updated_at": "2026-12-07T11:36:03+09:00",
     "run_count": 1,
     "summary": {
       "total_rows": 0,
