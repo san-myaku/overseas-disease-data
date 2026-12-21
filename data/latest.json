@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T08:54:11+09:00",
-  "last_success_at": "2026-12-20T08:54:11+09:00",
+  "generated_at": "2026-12-21T09:25:38+09:00",
+  "last_success_at": "2026-12-21T09:25:38+09:00",
   "run_status": "degraded",
   "health": {
     "overall": "WARN",
@@ -19,37 +19,37 @@
       "name": "WOAH WAHIS",
       "status": "ok",
       "url": "https://wahis.woah.org/",
-      "attempted_at": "2026-12-20T08:54:11+09:00",
-      "fetched_at": "2026-12-20T08:54:11+09:00",
-      "record_count": 222,
-      "detail": "直近窓 222報告 / 収集OK",
+      "attempted_at": "2026-12-21T09:25:38+09:00",
+      "fetched_at": "2026-12-21T09:25:38+09:00",
+      "record_count": 221,
+      "detail": "直近窓 221報告 / 収集OK",
       "error": false
     },
     "aphis": {
       "name": "USDA APHIS",
-      "status": "warn",
+      "status": "ok",
       "url": "https://www.aphis.usda.gov/",
-      "attempted_at": "2026-12-20T08:54:11+09:00",
-      "fetched_at": "2026-12-20T08:53:39+09:00",
+      "attempted_at": "2026-12-21T09:25:38+09:00",
+      "fetched_at": "2026-12-21T09:24:56+09:00",
       "record_count": 18,
-      "detail": "自動取得だが前回成功が1日前（aphis_export.csv）。今朝の取得が空振りの可能性。",
-      "error": true
+      "detail": "自動取得 当日更新（aphis_export.csv）",
+      "error": false
     },
     "mapa": {
       "name": "Brazil MAPA",
-      "status": "warn",
+      "status": "ok",
       "url": "https://mapa-indicadores.agricultura.gov.br/",
-      "attempted_at": "2026-12-20T08:54:11+09:00",
-      "fetched_at": "2026-12-20T08:53:55+09:00",
+      "attempted_at": "2026-12-21T09:25:38+09:00",
+      "fetched_at": "2026-12-21T09:25:12+09:00",
       "record_count": 7,
-      "detail": "自動取得だが前回成功が1日前（mapa_export.xlsx）。今朝の取得が空振りの可能性。 タイムアウト等で本日の自動取得ができていません。ブラジルの新規発生は公式サイトで手動確認を推奨します。",
-      "error": true
+      "detail": "自動取得 当日更新（mapa_export.xlsx）",
+      "error": false
     },
     "cfia": {
       "name": "カナダ CFIA",
       "status": "warn",
       "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders",
-      "attempted_at": "2026-12-20T08:54:11+09:00",
+      "attempted_at": "2026-12-21T09:25:38+09:00",
       "fetched_at": null,
       "record_count": null,
       "detail": "カナダの発生情報を確認できませんでした。公式ページを確認してください。",
@@ -59,8 +59,8 @@
       "name": "MAFF HPAI輸入停止",
       "status": "ok",
       "url": "https://www.maff.go.jp/aqs/topix/im/hpai.html",
-      "attempted_at": "2026-12-20T08:54:11+09:00",
-      "fetched_at": "2026-12-20T08:54:11+09:00",
+      "attempted_at": "2026-12-21T09:25:38+09:00",
+      "fetched_at": "2026-12-21T09:25:38+09:00",
       "record_count": 38,
       "detail": "27国 読込",
       "error": false
@@ -69,28 +69,28 @@
       "name": "MAFF 偶蹄類輸入停止",
       "status": "ok",
       "url": "https://www.maff.go.jp/aqs/hou/require/sub2.html",
-      "attempted_at": "2026-12-20T08:54:11+09:00",
-      "fetched_at": "2026-12-20T08:54:11+09:00",
+      "attempted_at": "2026-12-21T09:25:38+09:00",
+      "fetched_at": "2026-12-21T09:25:38+09:00",
       "record_count": 22,
       "detail": "33国 読込",
       "error": false
     },
     "condition_audit": {
       "name": "家畜衛生条件監査",
-      "status": "ok",
+      "status": "warn",
       "url": "https://www.maff.go.jp/aqs/hou/require/",
-      "attempted_at": "2026-12-20T08:54:11+09:00",
-      "fetched_at": "2026-12-20T08:54:11+09:00",
+      "attempted_at": "2026-12-21T09:25:38+09:00",
+      "fetched_at": "2026-12-21T09:25:38+09:00",
       "record_count": null,
-      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 238件を更新監視",
-      "error": false
+      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 238件を更新監視 / 公式PDF更新 168件。公式PDF: chicken-meet-24.pdf；公式PDF: chicken-meet-23.pdf；公式PDF: chicken-meet-29.pdf",
+      "error": true
     },
     "uk": {
       "name": "英国公式ページ更新監視",
       "status": "ok",
       "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
-      "attempted_at": "2026-12-20T08:54:11+09:00",
-      "fetched_at": "2026-12-20T08:54:11+09:00",
+      "attempted_at": "2026-12-21T09:25:38+09:00",
+      "fetched_at": "2026-12-21T09:25:38+09:00",
       "record_count": null,
       "detail": "最終更新: 2026-12-18T18:43:34+00:00 / 最新更新: 18 December 2026 Highly pathogenic avian influenza (HPAI) H5N1 was confirmed in commercial poultry at a second premises near Billinghay, North Kesteven, Lincolnshire (AIV2026/48). A 3km protection zone and a 10km surveillance zone have been declared around the premises. All poultry on the premises will be humanely culled. Following successful completion of disease control activities and surveillance in the zone, the protection zone around a premises near Thirsk, North Yorkshire, North Yorkshire (AIV2026/31) has ended and the area that formed it becomes part of the surveillance zone. Following",
       "error": false
@@ -256249,21 +256249,27 @@
     },
     {
       "name": "家畜衛生条件PDF/判定CSV",
-      "status": "公式ページ監視",
-      "changed": false,
+      "status": "公式情報更新あり",
+      "changed": true,
       "ok": true,
       "reliable": true,
       "url": "https://www.maff.go.jp/aqs/hou/require/",
-      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 238件を更新監視",
-      "issues": [],
+      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 238件を更新監視 / 公式PDF更新 168件。公式PDF: chicken-meet-24.pdf；公式PDF: chicken-meet-23.pdf；公式PDF: chicken-meet-29.pdf",
+      "issues": [
+        "公式PDF: chicken-meet-24.pdf",
+        "公式PDF: chicken-meet-23.pdf",
+        "公式PDF: chicken-meet-29.pdf",
+        "公式PDF: NL-kakin.pdf",
+        "公式PDF: chicken-meet-35.pdf"
+      ],
       "reviewed_count": 0
     }
   ],
-  "report_date": "2026-12-19",
+  "report_date": "2026-12-20",
   "daily_report": {
-    "report_date": "2026-12-19",
-    "first_generated_at": "2026-12-20T08:54:11+09:00",
-    "updated_at": "2026-12-20T08:54:11+09:00",
+    "report_date": "2026-12-20",
+    "first_generated_at": "2026-12-21T09:25:38+09:00",
+    "updated_at": "2026-12-21T09:25:38+09:00",
     "run_count": 1,
     "summary": {
       "total_rows": 0,
