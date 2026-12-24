@@ -1,7 +1,61 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T12:58:30+09:00",
+  "updated_at": "2026-12-24T15:33:00+09:00",
   "runs": [
+    {
+      "run_id": "51522060406",
+      "attempted_at": "2026-12-24T15:33:00+09:00",
+      "generated_at": "2026-12-24T14:57:42+09:00",
+      "last_success_at": "2026-12-22T11:45:05+09:00",
+      "event": "schedule",
+      "collector_outcome": "failure",
+      "run_status": "error",
+      "health_overall": "CRIT",
+      "summary": {
+        "total_rows": 185,
+        "total_events": 41,
+        "report_events": 16,
+        "new_counts": {
+          "WAHIS": 40,
+          "APHIS": 1,
+          "MAPA": 0
+        }
+      },
+      "sources": {
+        "wahis": {
+          "status": "ok",
+          "record_count": 229
+        },
+        "aphis": {
+          "status": "ok",
+          "record_count": 19
+        },
+        "mapa": {
+          "status": "ok",
+          "record_count": 7
+        },
+        "cfia": {
+          "status": "warn",
+          "record_count": null
+        },
+        "maff_hpai": {
+          "status": "ok",
+          "record_count": 38
+        },
+        "maff_cloven": {
+          "status": "ok",
+          "record_count": 22
+        },
+        "condition_audit": {
+          "status": "ok",
+          "record_count": null
+        },
+        "uk": {
+          "status": "ok",
+          "record_count": null
+        }
+      }
+    },
     {
       "run_id": "51499783980",
       "attempted_at": "2026-12-24T12:58:30+09:00",
@@ -4487,52 +4541,6 @@
         },
         "condition_audit": {
           "status": "ok",
-          "record_count": null
-        }
-      }
-    },
-    {
-      "run_id": "37245604541",
-      "attempted_at": "2026-10-05T08:58:50+09:00",
-      "generated_at": "2026-10-05T08:58:50+09:00",
-      "last_success_at": "2026-10-05T08:58:50+09:00",
-      "event": "schedule",
-      "collector_outcome": "success",
-      "run_status": "degraded",
-      "health_overall": "WARN",
-      "summary": {
-        "total_rows": 0,
-        "total_events": 0,
-        "report_events": 0,
-        "new_counts": {
-          "WAHIS": 0,
-          "APHIS": 0,
-          "MAPA": 0
-        }
-      },
-      "sources": {
-        "wahis": {
-          "status": "ok",
-          "record_count": 148
-        },
-        "aphis": {
-          "status": "warn",
-          "record_count": 8
-        },
-        "mapa": {
-          "status": "warn",
-          "record_count": 3
-        },
-        "maff_hpai": {
-          "status": "ok",
-          "record_count": 38
-        },
-        "maff_cloven": {
-          "status": "ok",
-          "record_count": 22
-        },
-        "condition_audit": {
-          "status": "warn",
           "record_count": null
         }
       }
