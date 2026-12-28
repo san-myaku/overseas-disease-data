@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T10:30:29+09:00",
-  "last_success_at": "2026-12-27T10:30:29+09:00",
-  "run_status": "ok",
+  "generated_at": "2026-12-28T10:15:24+09:00",
+  "last_success_at": "2026-12-28T10:15:24+09:00",
+  "run_status": "degraded",
   "health": {
-    "overall": "OK",
-    "message": "全情報源 正常"
+    "overall": "WARN",
+    "message": "一部の情報源に注意が必要です"
   },
   "validation": {
     "maff_hpai": {
@@ -19,8 +19,8 @@
       "name": "WOAH WAHIS",
       "status": "ok",
       "url": "https://wahis.woah.org/",
-      "attempted_at": "2026-12-27T10:30:29+09:00",
-      "fetched_at": "2026-12-27T10:30:29+09:00",
+      "attempted_at": "2026-12-28T10:15:24+09:00",
+      "fetched_at": "2026-12-28T10:15:24+09:00",
       "record_count": 220,
       "detail": "直近窓 220報告 / 収集OK",
       "error": false
@@ -29,8 +29,8 @@
       "name": "USDA APHIS",
       "status": "ok",
       "url": "https://www.aphis.usda.gov/",
-      "attempted_at": "2026-12-27T10:30:29+09:00",
-      "fetched_at": "2026-12-27T10:29:46+09:00",
+      "attempted_at": "2026-12-28T10:15:24+09:00",
+      "fetched_at": "2026-12-28T10:14:32+09:00",
       "record_count": 21,
       "detail": "自動取得 当日更新（aphis_export.csv）",
       "error": false
@@ -39,8 +39,8 @@
       "name": "Brazil MAPA",
       "status": "ok",
       "url": "https://mapa-indicadores.agricultura.gov.br/",
-      "attempted_at": "2026-12-27T10:30:29+09:00",
-      "fetched_at": "2026-12-27T10:30:03+09:00",
+      "attempted_at": "2026-12-28T10:15:24+09:00",
+      "fetched_at": "2026-12-28T10:14:49+09:00",
       "record_count": 7,
       "detail": "自動取得 当日更新（mapa_export.xlsx）",
       "error": false
@@ -49,8 +49,8 @@
       "name": "カナダ CFIA",
       "status": "ok",
       "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders",
-      "attempted_at": "2026-12-27T10:30:29+09:00",
-      "fetched_at": "2026-12-27T10:30:29+09:00",
+      "attempted_at": "2026-12-28T10:15:24+09:00",
+      "fetched_at": "2026-12-28T10:15:24+09:00",
       "record_count": 717,
       "detail": "カナダの発生情報を確認（新規0件）",
       "error": false
@@ -59,8 +59,8 @@
       "name": "MAFF HPAI輸入停止",
       "status": "ok",
       "url": "https://www.maff.go.jp/aqs/topix/im/hpai.html",
-      "attempted_at": "2026-12-27T10:30:29+09:00",
-      "fetched_at": "2026-12-27T10:30:29+09:00",
+      "attempted_at": "2026-12-28T10:15:24+09:00",
+      "fetched_at": "2026-12-28T10:15:24+09:00",
       "record_count": 38,
       "detail": "27国 読込",
       "error": false
@@ -69,47 +69,81 @@
       "name": "MAFF 偶蹄類輸入停止",
       "status": "ok",
       "url": "https://www.maff.go.jp/aqs/hou/require/sub2.html",
-      "attempted_at": "2026-12-27T10:30:29+09:00",
-      "fetched_at": "2026-12-27T10:30:29+09:00",
+      "attempted_at": "2026-12-28T10:15:24+09:00",
+      "fetched_at": "2026-12-28T10:15:24+09:00",
       "record_count": 22,
       "detail": "33国 読込",
       "error": false
     },
     "condition_audit": {
       "name": "家畜衛生条件監査",
-      "status": "ok",
+      "status": "warn",
       "url": "https://www.maff.go.jp/aqs/hou/require/",
-      "attempted_at": "2026-12-27T10:30:29+09:00",
-      "fetched_at": "2026-12-27T10:30:29+09:00",
+      "attempted_at": "2026-12-28T10:15:24+09:00",
+      "fetched_at": "2026-12-28T10:15:24+09:00",
       "record_count": null,
-      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 238件を更新監視",
-      "error": false
+      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 238件を更新監視 / 公式PDF更新 54件。公式PDF: OfficialListingofEligibleSuppliersforJapan.pdf；公式PDF: chicken-meet-25.pdf；公式PDF: chicken-meet-23.pdf",
+      "error": true
     },
     "uk": {
       "name": "英国公式ページ更新監視",
       "status": "ok",
       "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
-      "attempted_at": "2026-12-27T10:30:29+09:00",
-      "fetched_at": "2026-12-27T10:30:29+09:00",
+      "attempted_at": "2026-12-28T10:15:24+09:00",
+      "fetched_at": "2026-12-28T10:15:24+09:00",
       "record_count": null,
       "detail": "最終更新: 2026-12-23T14:38:30+00:00 / 最新更新: Following successful completion of disease control activities and surveillance within the zone, the surveillance zone around a premises near Garstang, Wyre, Lancashire (AIV 2026/24) has been revoked.",
       "error": false
     }
   },
   "summary": {
-    "total_rows": 0,
-    "total_events": 0,
+    "total_rows": 1,
+    "total_events": 1,
     "report_events": 0,
-    "action_counts": {},
+    "action_counts": {
+      "対象外": 1
+    },
     "highlights": [],
     "new_counts": {
-      "WAHIS": 0,
+      "WAHIS": 1,
       "APHIS": 0,
       "MAPA": 0,
       "CFIA": 0
     }
   },
-  "records": [],
+  "records": [
+    {
+      "source": "WAHIS",
+      "country": "India",
+      "country_jp": "インド",
+      "report_number": 1,
+      "disease_raw": "High pathogenicity avian influenza viruses (Inf. with) (poultry)",
+      "genotype": "H5N1",
+      "disease": "高病原性鳥インフルエンザ（家きん）",
+      "reason": "First occurrence in a zone or a compartment",
+      "start_date": "2026/10/19",
+      "end_date": "",
+      "report_date": "2026/12/23",
+      "region1": "-",
+      "region2": "-",
+      "region3": "-",
+      "action": "対象外",
+      "report_target": "",
+      "new_suspension": "",
+      "suspension_status": "",
+      "commodity": "家きん肉等・生体家きん",
+      "agreement": "条件なし",
+      "importance": "高",
+      "category": "FUR",
+      "is_wild": "",
+      "event_status": "On-going",
+      "category_raw": "FUR",
+      "maff_region": "",
+      "condition_diseases": "",
+      "condition_basis": "",
+      "source_url": "https://wahis.woah.org/#/in-review/7979?reportId=188162&fromPage=event-dashboard-url"
+    }
+  ],
   "aphis_map_records": [
     {
       "source": "APHIS",
@@ -257185,35 +257219,75 @@
     },
     {
       "name": "家畜衛生条件PDF/判定CSV",
-      "status": "公式ページ監視",
-      "changed": false,
+      "status": "公式情報更新あり",
+      "changed": true,
       "ok": true,
       "reliable": true,
       "url": "https://www.maff.go.jp/aqs/hou/require/",
-      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 238件を更新監視",
-      "issues": [],
+      "detail": "GitHub運用版ではPCローカルPDF本文と条件CSVの照合は対象外 / 公式条件ページ 7/7件取得 / PDFリンク 238件を更新監視 / 公式PDF更新 54件。公式PDF: OfficialListingofEligibleSuppliersforJapan.pdf；公式PDF: chicken-meet-25.pdf；公式PDF: chicken-meet-23.pdf",
+      "issues": [
+        "公式PDF: OfficialListingofEligibleSuppliersforJapan.pdf",
+        "公式PDF: chicken-meet-25.pdf",
+        "公式PDF: chicken-meet-23.pdf",
+        "公式PDF: 2026-12-01_JP_internetlijst_rundsvlees_versie-1_en.pdf",
+        "公式PDF: chicken-meet-3.pdf"
+      ],
       "reviewed_count": 0
     }
   ],
-  "report_date": "2026-12-26",
+  "report_date": "2026-12-27",
   "daily_report": {
-    "report_date": "2026-12-26",
-    "first_generated_at": "2026-12-27T10:30:29+09:00",
-    "updated_at": "2026-12-27T10:30:29+09:00",
+    "report_date": "2026-12-27",
+    "first_generated_at": "2026-12-28T10:15:24+09:00",
+    "updated_at": "2026-12-28T10:15:24+09:00",
     "run_count": 1,
     "summary": {
-      "total_rows": 0,
-      "total_events": 0,
+      "total_rows": 1,
+      "total_events": 1,
       "report_events": 0,
-      "action_counts": {},
+      "action_counts": {
+        "対象外": 1
+      },
       "highlights": [],
       "new_counts": {
-        "WAHIS": 0,
+        "WAHIS": 1,
         "APHIS": 0,
         "MAPA": 0,
         "CFIA": 0
       }
     },
-    "records": []
+    "records": [
+      {
+        "source": "WAHIS",
+        "country": "India",
+        "country_jp": "インド",
+        "report_number": 1,
+        "disease_raw": "High pathogenicity avian influenza viruses (Inf. with) (poultry)",
+        "genotype": "H5N1",
+        "disease": "高病原性鳥インフルエンザ（家きん）",
+        "reason": "First occurrence in a zone or a compartment",
+        "start_date": "2026/10/19",
+        "end_date": "",
+        "report_date": "2026/12/23",
+        "region1": "-",
+        "region2": "-",
+        "region3": "-",
+        "action": "対象外",
+        "report_target": "",
+        "new_suspension": "",
+        "suspension_status": "",
+        "commodity": "家きん肉等・生体家きん",
+        "agreement": "条件なし",
+        "importance": "高",
+        "category": "FUR",
+        "is_wild": "",
+        "event_status": "On-going",
+        "category_raw": "FUR",
+        "maff_region": "",
+        "condition_diseases": "",
+        "condition_basis": "",
+        "source_url": "https://wahis.woah.org/#/in-review/7979?reportId=188162&fromPage=event-dashboard-url"
+      }
+    ]
   }
 }
