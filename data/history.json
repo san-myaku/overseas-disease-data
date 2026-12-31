@@ -1,7 +1,62 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T10:58:44+09:00",
+  "updated_at": "2026-12-31T10:46:20+09:00",
   "runs": [
+    {
+      "run_id": "52880867864",
+      "attempted_at": "2026-12-31T10:46:20+09:00",
+      "generated_at": "2026-12-31T10:46:19+09:00",
+      "last_success_at": "2026-12-31T10:46:19+09:00",
+      "event": "schedule",
+      "collector_outcome": "success",
+      "run_status": "degraded",
+      "health_overall": "WARN",
+      "summary": {
+        "total_rows": 37,
+        "total_events": 24,
+        "report_events": 10,
+        "new_counts": {
+          "WAHIS": 19,
+          "APHIS": 5,
+          "MAPA": 0,
+          "CFIA": 0
+        }
+      },
+      "sources": {
+        "wahis": {
+          "status": "ok",
+          "record_count": 226
+        },
+        "aphis": {
+          "status": "ok",
+          "record_count": 22
+        },
+        "mapa": {
+          "status": "ok",
+          "record_count": 7
+        },
+        "cfia": {
+          "status": "ok",
+          "record_count": 718
+        },
+        "maff_hpai": {
+          "status": "ok",
+          "record_count": 38
+        },
+        "maff_cloven": {
+          "status": "ok",
+          "record_count": 22
+        },
+        "condition_audit": {
+          "status": "ok",
+          "record_count": null
+        },
+        "uk": {
+          "status": "warn",
+          "record_count": null
+        }
+      }
+    },
     {
       "run_id": "52658229376",
       "attempted_at": "2026-12-30T10:58:44+09:00",
@@ -4546,52 +4601,6 @@
         "mapa": {
           "status": "ok",
           "record_count": 3
-        },
-        "maff_hpai": {
-          "status": "ok",
-          "record_count": 38
-        },
-        "maff_cloven": {
-          "status": "ok",
-          "record_count": 22
-        },
-        "condition_audit": {
-          "status": "ok",
-          "record_count": null
-        }
-      }
-    },
-    {
-      "run_id": "38337547996",
-      "attempted_at": "2026-10-13T11:39:42+09:00",
-      "generated_at": "2026-10-13T11:39:42+09:00",
-      "last_success_at": "2026-10-13T11:39:42+09:00",
-      "event": "schedule",
-      "collector_outcome": "success",
-      "run_status": "ok",
-      "health_overall": "OK",
-      "summary": {
-        "total_rows": 217,
-        "total_events": 32,
-        "report_events": 5,
-        "new_counts": {
-          "WAHIS": 29,
-          "APHIS": 3,
-          "MAPA": 0
-        }
-      },
-      "sources": {
-        "wahis": {
-          "status": "ok",
-          "record_count": 171
-        },
-        "aphis": {
-          "status": "ok",
-          "record_count": 10
-        },
-        "mapa": {
-          "status": "ok",
-          "record_count": 4
         },
         "maff_hpai": {
           "status": "ok",
